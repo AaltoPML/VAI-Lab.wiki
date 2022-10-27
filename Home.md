@@ -1,4 +1,4 @@
-What are we working on in the near future:
+**What are we working on in the near future** (_short-term_):
 - [ ] Check repo for opening ([@cam586](https://github.com/cam586) & [@sevisal](https://github.com/sevisal), [@teemu-ruokolainen](https://github.com/teemu-ruokolainen) check repo)
 - [ ] Open it ([@cam586](https://github.com/cam586) & [@sevisal](https://github.com/sevisal))
 - [ ] Test some of the examples, see if we can run them (AaltoRSE)
@@ -10,3 +10,14 @@ What are we working on in the near future:
     https://github.com/numpy/numpy/blob/main/numpy/random/tests/test_random.py
 - [ ] Tests that run on Github Actions ([@teemu-ruokolainen](https://github.com/teemu-ruokolainen))
 - [ ] Report on progress and decide next steps
+
+**What we plan to change** (_mid-term_):
+- [ ] Data passing structuring/architecture
+- [ ] Parallelisation/concurrent execution
+- [ ] Scalability
+
+**Nice to have things** (_long-term_):
+- [ ] Stable version on operating systems
+- [ ] Compatibility with proprietary licensed software
+- [ ] Run the pipeline on a server
+- [ ] AI assistance
