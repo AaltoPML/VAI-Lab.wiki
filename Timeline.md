@@ -1,5 +1,6 @@
 **What are we working on in the near future** (_short-term_):
 - [ ] Check repo for opening ([@cam586](https://github.com/cam586) & [@sevisal](https://github.com/sevisal), [@teemu-ruokolainen](https://github.com/teemu-ruokolainen) check repo)
+- [ ] Add disclaimers and timeline to README.md (@cam586)
 - [ ] Open it ([@cam586](https://github.com/cam586) & [@sevisal](https://github.com/sevisal))
 - [ ] Test some of the examples, see if we can run them (AaltoRSE)
 - [ ] Make it a Python package, requirements file, install instructions from the package, etc. ([@teemu-ruokolainen](https://github.com/teemu-ruokolainen))
