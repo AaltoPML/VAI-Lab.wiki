@@ -1,3 +1,5 @@
+Finer grain todos are tracked in the [Project](https://github.com/AaltoPML/VAI-labs/projects/1)
+
 **What are we working on in the near future** (_short-term_):
 - [X] Check repo for opening ([@cam586](https://github.com/cam586) & [@sevisal](https://github.com/sevisal), [@teemu-ruokolainen](https://github.com/teemu-ruokolainen) check repo)
 - [X] Add disclaimers and timeline to README.md (@cam586)
