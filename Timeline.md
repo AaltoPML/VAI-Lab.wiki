@@ -4,8 +4,8 @@ Finer grain todos are tracked in the [Project](https://github.com/AaltoPML/VAI-l
 - [X] Check repo for opening ([@cam586](https://github.com/cam586) & [@sevisal](https://github.com/sevisal), [@teemu-ruokolainen](https://github.com/teemu-ruokolainen) check repo)
 - [X] Add disclaimers and timeline to README.md (@cam586)
 - [X] Open it ([@cam586](https://github.com/cam586) & [@sevisal](https://github.com/sevisal))
-- [ ] Test some of the examples, see if we can run them (AaltoRSE)
-- [ ] Make it a Python package, requirements file, install instructions from the package, etc. ([@teemu-ruokolainen](https://github.com/teemu-ruokolainen))
+- [X] Test some of the examples, see if we can run them (AaltoRSE)
+- [X] Make it a Python package, requirements file, install instructions from the package, etc. ([@teemu-ruokolainen](https://github.com/teemu-ruokolainen))
 - [ ] Command line interface for GUI ([@teemu-ruokolainen](https://github.com/teemu-ruokolainen))
 - [ ] Command line interface for single tests from an XML file ([@cam586](https://github.com/cam586) & [@sevisal](https://github.com/sevisal)) example: `aidesign aidesign/examples/xml_files/test1.xml --output=results.txt`
 - [ ] Tests that run locally (pytest) (Teemu basic framework, [@cam586](https://github.com/cam586) & [@sevisal](https://github.com/sevisal) start adding more tests from there).
